@@ -114,4 +114,4 @@ Returns the recommended crop, top-3 crops with probabilities, a fertiliser plan 
 
 ## Author
 
-**Nihal Yadav** — M.Tech AI & ML, IIT Delhi · [GitHub](https://github.com/NIHAL670) · [LinkedIn](https://linkedin.com/in/nihal-yadav-5131582b8)
+**Nihal Yadav** — B.Tech AI & ML, AKGEC Ghaziabad · [GitHub](https://github.com/NIHAL670) · [LinkedIn](https://linkedin.com/in/nihal-yadav-5131582b8)
